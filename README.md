@@ -535,7 +535,7 @@ http://127.0.0.1:5000
 
   <tr>
     <td><b>Project Type</b></td>
-    <td>Final Year Project</td>
+    <td> 5th semester</td>
   </tr>
 
   <tr>
@@ -599,5 +599,5 @@ http://127.0.0.1:5000
 </p>
 
 <p align="center">
-  <b>Final Year Project – GTTC Belagavi</b>
+  <b> 5th semester Project – GTTC Belagavi</b>
 </p>
