@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <b>Final Year Project | GTTC Belagavi</b>
+  <b>5th semester | GTTC Belagavi</b>
 </p>
 
 <hr>
@@ -18,7 +18,7 @@
 
 <p>
   <b>ImagePro Studio</b> is a web-based Image Processing application developed
-  as a <b>Final Year Project</b> by students of the Artificial Intelligence &
+  as a <b>5th semester Project</b> by students of the Artificial Intelligence &
   Machine Learning department at GTTC Belagavi.
 </p>
 
